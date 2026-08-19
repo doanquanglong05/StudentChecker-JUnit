@@ -14,4 +14,14 @@ public class MainTest {
     void testOddNumber() {
         assertFalse(Main.isEven(3));
     }
+
+    @Test
+    void testAnotherEvenNumber() {
+        assertTrue(Main.isEven(10));
+    }
+
+    @Test
+    void testAnotherOddNumber() {
+        assertFalse(Main.isEven(7));
+    }
 }
